@@ -22,7 +22,11 @@ It's simple! Go to the device you want to check in, and go to the `User & Locati
 - `default` for a standard check-in
 - A numeric policy ID for a specific policy
 
-Once complete, click `Save`. This device will now become in-scope for your configuration profile. The profile will be deployed to the device immediately over APNS. Within a few seconds, the LaunchDaemon will detect the plist and fire the script, which will then read the `Room` value and execute the appropriate check-in.
+Once complete, click `Save`.
+
+![jamf device inventory display](https://github.com/mhrono/jamf-checkin-watcher/blob/master/deviceInventory.png)
+
+This device will now become in-scope for your configuration profile. The profile will be deployed to the device immediately over APNS. Within a few seconds, the LaunchDaemon will detect the plist and fire the script, which will then read the `Room` value and execute the appropriate check-in.
 
 Finally, the device will update inventory to remove itself from scope for the profile, which will remove it and bring the device back to where it was. This can then be run again as many times as you need.
 
