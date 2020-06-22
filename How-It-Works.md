@@ -32,7 +32,9 @@ You'll need a Smart Computer Group with the following criteria:
 
 The key to this workflow is the configuration profile. Use jamf's `Application & Custom Settings` payload to upload a plist containing your desired policy execution.
 
-To create this plist, run `defaults write com.$orgName.checkin checkin $checkinValue`
+To create this plist, run `defaults write com.$orgName.checkin policyid $ROOM`.
+
+This will take advantage of jamf's inventory substitution in configuration profiles, for more information about how this works, see [jamf's documentation](https://docs.jamf.com/10.22.0/jamf-pro/administrator-guide/Computer_Configuration_Profiles.html)
 
 Substitute your org name, and either `default` for a standard check-in, or a specific policy ID number depending on what type of check-in you need.
 
