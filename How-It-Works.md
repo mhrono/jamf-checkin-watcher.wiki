@@ -40,4 +40,6 @@ Note: Be sure to use the same org name here as you do in your implementation scr
 
 Once you have your plist created, grab it from `~/Library/Preferences/` and upload it to jamf in your profile.
 
+![configuration profile payload](https://github.com/mhrono/jamf-checkin-watcher/blob/master/profilePayload.png)
+
 Finally, scope your profile to the Smart Computer Group created above, and save.
