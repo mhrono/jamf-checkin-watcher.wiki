@@ -26,6 +26,8 @@ You'll need a Smart Computer Group with the following criteria:
 - Room is not (empty)
 - Room is not `none`
 
+![smart computer group criteria](https://github.com/mhrono/jamf-checkin-watcher/blob/master/smartGroupCriteria.png)
+
 ### Configuration Profile
 
 The key to this workflow is the configuration profile. Use jamf's `Application & Custom Settings` payload to upload a plist containing your desired policy execution.
