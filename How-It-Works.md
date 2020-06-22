@@ -36,8 +36,6 @@ To create this plist, run `defaults write com.$orgName.checkin policyid $ROOM`.
 
 This will take advantage of jamf's inventory substitution in configuration profiles, for more information about how this works, see [jamf's documentation](https://docs.jamf.com/10.22.0/jamf-pro/administrator-guide/Computer_Configuration_Profiles.html)
 
-Substitute your org name, and either `default` for a standard check-in, or a specific policy ID number depending on what type of check-in you need.
-
 Note: Be sure to use the same org name here as you do in your implementation script.
 
 Once you have your plist created, grab it from `~/Library/Preferences/` and upload it to jamf in your profile.
