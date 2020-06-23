@@ -33,3 +33,5 @@ Finally, the device will update inventory to remove itself from scope for the pr
 ## What if I have a bunch of devices I need checking in?
 
 You can use the jamf API to mass-update the `Room` value on multiple devices. I didn't have a need to do this, so I didn't script that. It would be fairly trivial to do so.
+
+**Note:** Jamf's MDM queue has a built-in limitation of 100 push notifications (which includes profile deployments) per minute. If you're trying to do this on a large number of devices, it may take a bit to actually hit every device. Thanks to Bradley Chapman on the MacAdmins Slack for pointing this out!
